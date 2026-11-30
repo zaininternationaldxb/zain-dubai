@@ -277,7 +277,7 @@ export default function InternationalPropertyDetailsPage() {
                   </a>
 
                   <a
-                    href="tel:+971000000000"
+                    href="tel:+971521362224"
                     className={cn(
                       "flex items-center justify-center gap-2 rounded-[5px] py-3 text-sm font-semibold",
                       "bg-[#111827] text-white hover:bg-[#111827]/90 transition",
