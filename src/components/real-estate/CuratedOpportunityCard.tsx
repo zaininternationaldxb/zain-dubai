@@ -125,10 +125,12 @@ export function CuratedOpportunityCard({
           <Bath className="h-4 w-4 text-[hsl(var(--brand))]" />
           {property.baths} Baths
         </span>
-        <span className="inline-flex items-center gap-2">
-          <Ruler className="h-4 w-4 text-[hsl(var(--brand))]" />
-          {property.areaSqFt.toLocaleString()} SQ.FT
-        </span>
+        {property.areaSqFt > 0 ? (
+          <span className="inline-flex items-center gap-2">
+            <Ruler className="h-4 w-4 text-[hsl(var(--brand))]" />
+            {property.areaSqFt.toLocaleString()} SQ.FT
+          </span>
+        ) : null}
       </div>
 
       <div className="mt-4 text-base font-semibold tracking-tight text-foreground">

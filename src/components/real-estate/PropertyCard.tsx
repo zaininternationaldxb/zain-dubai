@@ -79,10 +79,12 @@ export function PropertyCard({
             <Bath className="h-4 w-4" />
             {property.baths} Baths
           </span>
-          <span className="inline-flex items-center gap-1 rounded-[6px] bg-muted/50 px-2.5 py-1">
-            <Ruler className="h-4 w-4" />
-            {property.areaSqFt.toLocaleString()} sqft
-          </span>
+          {property.areaSqFt > 0 ? (
+            <span className="inline-flex items-center gap-1 rounded-[6px] bg-muted/50 px-2.5 py-1">
+              <Ruler className="h-4 w-4" />
+              {property.areaSqFt.toLocaleString()} sqft
+            </span>
+          ) : null}
         </div>
 
         <p className="mt-3 line-clamp-2 text-sm text-foreground/80">

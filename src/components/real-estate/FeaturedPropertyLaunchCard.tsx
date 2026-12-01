@@ -116,10 +116,12 @@ export function FeaturedPropertyLaunchCard({
             <Bath className="h-4 w-4" />
             {property.baths} Baths
           </span>
-          <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-2 ring-1 ring-white/15 backdrop-blur">
-            <Ruler className="h-4 w-4" />
-            {property.areaSqFt.toLocaleString()} sqft
-          </span>
+          {property.areaSqFt > 0 ? (
+            <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-2 ring-1 ring-white/15 backdrop-blur">
+              <Ruler className="h-4 w-4" />
+              {property.areaSqFt.toLocaleString()} sqft
+            </span>
+          ) : null}
         </div>
       </div>
     </article>
